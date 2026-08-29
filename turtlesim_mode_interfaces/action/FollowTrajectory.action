@@ -1,0 +1,10 @@
+# Coordenadas de exactamente tres puntos dentro de la ventana de turtlesim.
+float32[3] x
+float32[3] y
+---
+bool completed
+string message
+---
+uint8 current_point
+float32 distance_remaining
+

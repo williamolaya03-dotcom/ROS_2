@@ -1,0 +1,11 @@
+uint8 MANUAL=0
+uint8 CIRCLE=1
+uint8 TRAJECTORY=2
+
+uint8 mode
+bool clockwise
+---
+bool success
+string message
+uint8 active_mode
+
